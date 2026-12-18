@@ -22,4 +22,4 @@ A type of <b>wallet</b> containing <i>money.</i>
 <a class="left" href="/blog/">← Previous</a>
 </div>
 
-<a onclick="topFunction()" id="btn-to-top">Top</a> 
+<a onclick="topFunction()" id="btn-to-top">✗</a> 
