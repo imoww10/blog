@@ -58,4 +58,4 @@ Becoming an ideal human being.
 <a href="./ㅤ/">Next →</a>
 </div>
 
-<a onclick="topFunction()" id="btn-to-top">Top</a>
+<a onclick="topFunction()" id="btn-to-top">✗</a>
