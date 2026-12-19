@@ -8,7 +8,7 @@ title: Welcome To Isekai!
 <center><img style="box-shadow: 0 0 0 8px rgba(0, 255, 255, 0.1);
 " class="icon" src="./assets/img/ic.jpg" alt="Icon"></center>
 
-Hello, <b>greedy</b> and <i>avaricious</i> human, welcome to my personal blog archive. <u>The universe</u> holds many mysteries js waiting to be unraveled, so brace ur self.
+Hello, greedy and avaricious human, welcome to my personal blog archive. The universe holds many mysteries js waiting to be unraveled, so brace ur self.
 
 <div class="separator"></div>
 
