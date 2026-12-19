@@ -9,8 +9,7 @@ categories: [hosting]
 Below is a list of sites that offer free hosting. I’m not sure if these are relevant to u or not, js try them out 1 by 1.
 
 
-<pre><b>
-
+<pre>
 https://unaux.com
 https://surge.sh
 https://about.readthedocs.com
@@ -35,5 +34,4 @@ https://ezyro.com
 https://dash.cloudflare.com
 https://heliohost.org
 https://render.com
-
-</b></pre>
+</pre>
