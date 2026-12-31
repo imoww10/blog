@@ -7,12 +7,9 @@ categories: [Search Engine]
 ---
 
 <style>
-  header {
-    display: none;
+  header, nav, .site-header {
+    display: none !important;
   }
-  /*h2:first-of-type {
-    display: none;
-  }*/
 </style>
 
 This page provides a fairly extensive list of Custom Search Engines to be added to Brave Browser's alternative searches.
