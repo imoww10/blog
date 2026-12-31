@@ -2,7 +2,7 @@
 layout: post
 title: Knowledge
 description: ᓀ‸ᓂ
-date: 2027-01-01
+date: 2026-12-31
 categories: [Knowledge]
 ---
 
