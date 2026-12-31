@@ -6,6 +6,12 @@ date: 2025-12-18
 categories: [hosting]
 ---
 
+<style>
+  header, nav, .site-header {
+    display: none !important;
+  }
+</style>
+
 Below is a list of sites that offer free hosting. I’m not sure if these are relevant to u or not, js try them out 1 by 1.
 
 
