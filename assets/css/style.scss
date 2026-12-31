@@ -1,8 +1,8 @@
 ---
 ---
 
-$header-bg-color: #060b14;
-$header-bg-color-secondary: #0a192f;
+$header-bg-color: transparent;
+$header-bg-color-secondary: transparent;
 $header-heading-color: #060b14;
 $section-headings-color: #0a192f;
 $body-text-color: #b8faff;
@@ -48,22 +48,23 @@ body {
   background-repeat: no-repeat, repeat, repeat;
   color: var(--body-fg);
   font-family: 'Orbitron', sans-serif;
-
+  letter-spacing: 1px;
   font-size: 17px;
 }
 
 .page-header {
   position: relative;
   z-index: 9998;
-  background-color: transparent;
-  background-image: linear-gradient(
+  background-color: transparent !important;
+  /*background-image: linear-gradient(
     180deg,
     rgba(0, 255, 255, 0.1) 0%,
     rgba(6, 11, 20, 0.85) 100%
-  );
+  );*/
+  background-image: none !important;
   border-bottom: 2px solid transparent;
   border-image: linear-gradient(to right, #060b14, var(--accent) 50%, #060b14)
-    20;
+    10;
 }
 
 .project-name {
@@ -87,7 +88,8 @@ a {
 
 a:hover {
   color: var(--accent);
-  background: var(--hover-bg);
+  /*background: var(--hover-bg);*/
+  background: transparent;
   text-decoration: none;
   text-shadow: 0 0 8px rgba(0, 255, 255, 0.7);
   border-bottom: 1px solid var(--accent);
@@ -115,7 +117,6 @@ a:hover {
   color: var(--accent);
   border: 1px solid var(--accent);
   font-family: 'Orbitron', sans-serif;
-
   font-size: 17px;
   font-weight: bold;
   letter-spacing: 0.08em;
@@ -140,8 +141,7 @@ a:hover {
   border: 1px solid var(--line);
   border-radius: 0px;
   color: var(--body-fg);
-  font-family: 'Orbitron', sans-serif;
-
+  font-family: Courier New;
   font-size: 17px;
 }
 
