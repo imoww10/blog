@@ -12,6 +12,19 @@ categories: [Knowledge]
   }
 </style>
 
+<pre><center>
+         ,..........   ..........,
+     ,..,'          '.'          ',..,
+    ,' ,'            :            ', ',
+   ,' ,'             :             ', ',
+  ,' ,'              :              ', ',
+ ,' ,'............., : ,.............', ',
+,'  '............   '.'   ............'  ',
+ '''''''''''''''''';''';''''''''''''''''''
+                    '''
+
+</center></pre>
+
 The page contains topics of science that are drained for purposes such as research, to broaden knowledge, or simply to be curious about what this page is made for.
 
 ## Learn Github:
