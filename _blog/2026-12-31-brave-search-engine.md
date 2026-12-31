@@ -6,6 +6,8 @@ date: 2026-12-31
 categories: [Search Engine]
 ---
 
+This page provides a fairly extensive list of Custom Search Engines to be added to Brave Browser's alternative searches.
+
 <pre>
 https://search.censys.io/search?resource=hosts&q=%s
 https://fofa.info/result?qbase64=%s
