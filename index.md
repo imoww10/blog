@@ -5,8 +5,8 @@ title: Welcome To Isekai!
 
 ## HELLO, <i>NINGEN!</i> WELCOME TO <b>ISEKAI</b>.
 
-<center><img style="box-shadow: 0 0 0 8px rgba(0, 255, 255, 0.1);
-" class="icon" src="./assets/img/ic.jpg" alt="Icon"></center>
+<!--<center><img style="box-shadow: 0 0 0 8px rgba(0, 255, 255, 0.1);
+" class="icon" src="./assets/img/ic.jpg" alt="Icon"></center>-->
 
 Hello,  greedy  and  avaricious  human,  welcome  to  my  personal  blog  archive.  The  universe  holds  many  mysteries  js  waiting  to  be  unraveled,  so  brace  ur  self.
 
