@@ -50,8 +50,7 @@ Becoming  an  ideal  human  being.
 ## ONLINE TOOLS:
 
 <ul>
-  <li><a href="./tools/js/">Javascript Obfuscator</a></li>
-  I’m js a <i>"skid"</i> btw, but the difference is that I’ve added a few methods that are actually quite interesting to try out; I’ll include them in this tool next time.
+  <li><a href="./tools/js/">Javascript Obfuscator</a></li> — I’m js a <i>"skid"</i> btw, but the difference is that I’ve added a few methods that are actually quite interesting to try out; I’ll include them in this tool next time.
 </ul>
 
 <br />
