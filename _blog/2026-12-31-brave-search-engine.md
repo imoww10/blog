@@ -6,10 +6,10 @@ date: 2026-12-31
 categories: [Search Engine]
 ---
 
-```
+<pre>
 https://search.censys.io/search?resource=hosts&q=%s
 https://fofa.info/result?qbase64=%s
 https://urlscan.io/search/#%s
 https://www.shodan.io/search?query=%s
 https://www.zoomeye.org/searchResult?q=%s
-```
+</pre>
