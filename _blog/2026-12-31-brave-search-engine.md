@@ -4,6 +4,7 @@ title: Brave Search Engine
 description: ᓀ‸ᓂ
 date: 2026-12-31
 categories: [Search Engine]
+hide_header: true
 ---
 
 This page provides a fairly extensive list of Custom Search Engines to be added to Brave Browser's alternative searches.
