@@ -86,7 +86,7 @@ a:hover {
   background: transparent;
   text-decoration: none;
   text-shadow: 0 0 8px rgba(0, 255, 255, 0.7);
-  border-bottom: 1px dotted var(--accent);
+  border-bottom: 1px solid var(--accent);
 }
 
 .site-footer {
@@ -230,7 +230,7 @@ h6 {
 }
 
 .separator::before {
-  content: "✴";
+  content: "• • •";
   display: block;
 }
 
