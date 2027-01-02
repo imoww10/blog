@@ -8,7 +8,7 @@ title: Archive
 <!--<center><img style="border-radius:8px;" width="100%" src="../assets/img/banner5.jpg" alt="Banner"></center>-->
 <!--![Header](https://capsule-render.vercel.app/api?type=Waving&color=timeGradient&height=100&animation=fadeIn&section=header&text=IDK&fontSize=100)-->
 
-A type of <b>wallet</b> containing <i>money.</i>
+A type of wallet containing money.
 
 <ul>
   {% for post in site.blog %}
