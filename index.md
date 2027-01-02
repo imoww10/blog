@@ -3,7 +3,7 @@ layout: default
 title: Welcome To Isekai!
 ---
 
-## HELLO, <i>NINGEN!</i> WELCOME TO <b>ISEKAI</b>.
+## HELLO, NINGEN! WELCOME TO ISEKAI.
 
 <!--<center><img style="box-shadow: 0 0 0 8px rgba(0, 255, 255, 0.1);
 " class="icon" src="./assets/img/ic.jpg" alt="Icon"></center>-->
@@ -50,7 +50,8 @@ Becoming  an  ideal  human  being.
 ## ONLINE TOOLS:
 
 <ul>
-  <li><a href="./tools/js/">Javascript Obfuscator</a></li> — I’m js a <i>"skid"</i> btw, but the difference is that I’ve added a few methods that are actually quite interesting to try out; I’ll include them in this tool next time.
+  <li><a href="./tools/js/">Javascript Obfuscator</a></li>
+  <li><a href="https://imoww10.github.io/pdf-viewer/">PDF Viewer</a></li>
 </ul>
 
 <br />
